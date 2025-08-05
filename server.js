@@ -4,7 +4,6 @@ import cors from 'cors'
 import dotenv from 'dotenv'
 import router from './router/Register.js';
 import router2 from './router/Login.js';
-import user from './user.json' assert { type: 'json' };
 
 import fs from 'fs';
 import path from 'path';
